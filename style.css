@@ -83,6 +83,8 @@ p { margin: 0; }
 .stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .store { display: inline-flex; flex-direction: column; gap: 1px; padding: 10px 18px; border-radius: 12px; min-width: 148px;
          border: 1px solid rgba(255,255,255,.4); color: var(--sheet-ink); }
+a.store { text-decoration: none; }
+a.store:hover, a.store:focus-visible { border-color: var(--sheet-ink); }
 .store small { font-size: 12px; color: var(--sheet-muted); }
 .store b { font-size: 17px; font-variation-settings: "wdth" 112; }
 .hero-phones { position: relative; display: flex; justify-content: center; align-items: flex-end; }
